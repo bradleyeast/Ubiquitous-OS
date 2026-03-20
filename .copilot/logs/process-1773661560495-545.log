@@ -1,0 +1,21 @@
+2026-03-16T11:46:00.991Z [INFO] Starting Copilot CLI: 1.0.4
+2026-03-16T11:46:00.991Z [INFO] Node.js version: v24.11.1
+2026-03-16T11:46:00.993Z [INFO] Registering foreground session: 2d9da090-c83e-4c3f-86cb-942f56277b3d
+2026-03-16T11:46:01.003Z [INFO] Workspace initialized: 2d9da090-c83e-4c3f-86cb-942f56277b3d (checkpoints: 0)
+2026-03-16T11:46:01.302Z [INFO] Registering foreground session: 2d9da090-c83e-4c3f-86cb-942f56277b3d
+2026-03-16T11:46:01.305Z [INFO] Login status unknown
+2026-03-16T11:46:01.320Z [INFO] Remote session access enabled
+2026-03-16T11:46:01.323Z [INFO] Init suggestion check completed
+2026-03-16T11:46:01.359Z [INFO] Welcome bradleyeast!
+2026-03-16T11:46:01.384Z [ERROR] Starting remote MCP client for github-mcp-server with url: https://api.individual.githubcopilot.com/mcp/readonly
+2026-03-16T11:46:01.384Z [ERROR] Creating MCP client for github-mcp-server...
+2026-03-16T11:46:01.385Z [ERROR] Connecting MCP client for github-mcp-server...
+2026-03-16T11:46:02.018Z [INFO] Using default model: gpt-5-mini
+2026-03-16T11:46:02.242Z [ERROR] MCP client for github-mcp-server connected, took 857ms
+2026-03-16T11:46:02.243Z [ERROR] Started MCP client for remote server github-mcp-server
+2026-03-16T11:46:02.243Z [ERROR] GitHub MCP server configured after authentication
+2026-03-16T11:46:02.290Z [INFO] Using default model: gpt-5-mini
+2026-03-16T11:46:10.581Z [INFO] Successfully downloaded package, restart to update to version 1.0.5
+2026-03-16T11:46:22.295Z [WARNING] Failed to update binary: Error: EACCES: permission denied, mkdir '/usr/local/lib/node_modules/@github/copilot/node_modules/@github/copilot-linux-x64/.copilot-update-1773661582284'
+2026-03-17T11:19:23.382Z [ERROR] MCP transport for github-mcp-server closed
+2026-03-17T11:19:23.383Z [ERROR] MCP client for github-mcp-server closed

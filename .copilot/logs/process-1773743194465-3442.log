@@ -1,0 +1,19 @@
+2026-03-17T10:26:35.708Z [INFO] Starting Copilot CLI: 1.0.6
+2026-03-17T10:26:35.709Z [INFO] Node.js version: v24.11.1
+2026-03-17T10:26:35.725Z [INFO] Registering foreground session: ca1309ee-0429-40e7-848d-06d2d037ca61
+2026-03-17T10:26:35.733Z [INFO] Workspace initialized: ca1309ee-0429-40e7-848d-06d2d037ca61 (checkpoints: 0)
+2026-03-17T10:26:35.944Z [INFO] No update needed, current version is 1.0.6, fetched latest release is v1.0.6
+2026-03-17T10:26:37.006Z [INFO] Login status unknown
+2026-03-17T10:26:37.006Z [INFO] Registering foreground session: ca1309ee-0429-40e7-848d-06d2d037ca61
+2026-03-17T10:26:37.169Z [INFO] Remote session access enabled
+2026-03-17T10:26:37.210Z [INFO] Init suggestion check completed
+2026-03-17T10:26:37.502Z [INFO] Welcome bradleyeast!
+2026-03-17T10:26:37.695Z [ERROR] Starting remote MCP client for github-mcp-server with url: https://api.individual.githubcopilot.com/mcp/readonly
+2026-03-17T10:26:37.696Z [ERROR] Creating MCP client for github-mcp-server...
+2026-03-17T10:26:37.699Z [ERROR] Connecting MCP client for github-mcp-server...
+2026-03-17T10:26:37.807Z [INFO] Registering foreground session: ca1309ee-0429-40e7-848d-06d2d037ca61
+2026-03-17T10:26:38.903Z [ERROR] MCP client for github-mcp-server connected, took 1203ms
+2026-03-17T10:26:38.905Z [ERROR] Started MCP client for remote server github-mcp-server
+2026-03-17T10:26:38.911Z [ERROR] GitHub MCP server configured after authentication
+2026-03-17T10:27:03.351Z [ERROR] MCP transport for github-mcp-server closed
+2026-03-17T10:27:03.352Z [ERROR] MCP client for github-mcp-server closed

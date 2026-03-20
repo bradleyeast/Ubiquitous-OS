@@ -1,0 +1,22 @@
+2026-03-17T10:08:27.822Z [INFO] Starting Copilot CLI: 1.0.5
+2026-03-17T10:08:27.822Z [INFO] Node.js version: v24.11.1
+2026-03-17T10:08:27.823Z [INFO] Registering foreground session: d37ecca6-c98f-4cd5-8242-2cbac5b0755d
+2026-03-17T10:08:27.834Z [INFO] Workspace initialized: d37ecca6-c98f-4cd5-8242-2cbac5b0755d (checkpoints: 0)
+2026-03-17T10:08:28.141Z [INFO] Login status unknown
+2026-03-17T10:08:28.141Z [INFO] Registering foreground session: d37ecca6-c98f-4cd5-8242-2cbac5b0755d
+2026-03-17T10:08:28.159Z [INFO] Remote session access enabled
+2026-03-17T10:08:28.161Z [INFO] Init suggestion check completed
+2026-03-17T10:08:28.193Z [INFO] Welcome bradleyeast!
+2026-03-17T10:08:28.225Z [ERROR] Starting remote MCP client for github-mcp-server with url: https://api.individual.githubcopilot.com/mcp/readonly
+2026-03-17T10:08:28.226Z [ERROR] Creating MCP client for github-mcp-server...
+2026-03-17T10:08:28.227Z [ERROR] Connecting MCP client for github-mcp-server...
+2026-03-17T10:08:28.702Z [INFO] Using default model: claude-sonnet-4.6
+2026-03-17T10:08:29.016Z [ERROR] MCP client for github-mcp-server connected, took 788ms
+2026-03-17T10:08:29.016Z [ERROR] Started MCP client for remote server github-mcp-server
+2026-03-17T10:08:29.018Z [ERROR] GitHub MCP server configured after authentication
+2026-03-17T10:08:29.038Z [INFO] Using default model: claude-sonnet-4.6
+2026-03-17T10:08:32.387Z [INFO] Registering foreground session: d37ecca6-c98f-4cd5-8242-2cbac5b0755d
+2026-03-17T10:08:38.876Z [INFO] Successfully downloaded package, restart to update to version 1.0.6
+2026-03-17T10:08:50.745Z [WARNING] Failed to update binary: Error: EACCES: permission denied, mkdir '/usr/local/lib/node_modules/@github/copilot/node_modules/@github/copilot-linux-x64/.copilot-update-1773742130736'
+2026-03-17T10:09:35.756Z [ERROR] MCP transport for github-mcp-server closed
+2026-03-17T10:09:35.756Z [ERROR] MCP client for github-mcp-server closed

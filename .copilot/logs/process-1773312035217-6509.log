@@ -1,0 +1,123 @@
+2026-03-12T10:40:35.322Z [INFO] Starting Copilot CLI: 1.0.4
+2026-03-12T10:40:35.322Z [INFO] Node.js version: v24.11.1
+2026-03-12T10:40:35.324Z [INFO] Registering foreground session: 331cfd3b-c6e3-4856-83ad-311da33c806d
+2026-03-12T10:40:35.335Z [INFO] Workspace initialized: 331cfd3b-c6e3-4856-83ad-311da33c806d (checkpoints: 0)
+2026-03-12T10:40:35.659Z [INFO] Registering foreground session: 331cfd3b-c6e3-4856-83ad-311da33c806d
+2026-03-12T10:40:35.663Z [INFO] Login status unknown
+2026-03-12T10:40:35.682Z [INFO] Init suggestion check completed
+2026-03-12T10:40:35.774Z [INFO] Logged out
+2026-03-12T10:40:36.549Z [INFO] No update needed, current version is 1.0.4, fetched latest release is v1.0.4
+2026-03-12T10:43:34.170Z [INFO] Remote session access enabled
+2026-03-12T10:43:34.174Z [ERROR] Starting remote MCP client for github-mcp-server with url: https://api.individual.githubcopilot.com/mcp/readonly
+2026-03-12T10:43:34.175Z [ERROR] Creating MCP client for github-mcp-server...
+2026-03-12T10:43:34.176Z [ERROR] Connecting MCP client for github-mcp-server...
+2026-03-12T10:43:35.056Z [ERROR] MCP client for github-mcp-server connected, took 880ms
+2026-03-12T10:43:35.056Z [ERROR] Started MCP client for remote server github-mcp-server
+2026-03-12T10:43:35.057Z [ERROR] GitHub MCP server configured after authentication
+2026-03-12T10:43:35.081Z [ERROR] Starting remote MCP client for github-mcp-server with url: https://api.individual.githubcopilot.com/mcp/readonly
+2026-03-12T10:43:35.082Z [ERROR] Creating MCP client for github-mcp-server...
+2026-03-12T10:43:35.082Z [ERROR] Connecting MCP client for github-mcp-server...
+2026-03-12T10:43:35.092Z [INFO] Welcome bradleyeast!
+2026-03-12T10:43:35.200Z [ERROR] MCP transport for github-mcp-server closed
+2026-03-12T10:43:35.200Z [ERROR] MCP client for github-mcp-server closed
+2026-03-12T10:43:35.488Z [INFO] Using default model: gpt-5-mini
+2026-03-12T10:43:35.548Z [ERROR] MCP client for github-mcp-server connected, took 463ms
+2026-03-12T10:43:35.548Z [ERROR] Started MCP client for remote server github-mcp-server
+2026-03-12T10:43:35.549Z [ERROR] GitHub MCP server configured after authentication
+2026-03-12T10:43:35.565Z [INFO] Using default model: gpt-5-mini
+2026-03-12T11:19:28.497Z [INFO] Using default model: gpt-5-mini
+2026-03-12T11:19:28.500Z [INFO]  
+2026-03-12T11:19:28.501Z [INFO] --- Start of group: configured settings: ---
+2026-03-12T11:19:28.501Z [INFO] --- End of group ---
+2026-03-12T11:19:28.503Z [ERROR] Failed to load memories for prompt: Error: GitHub repository name is required
+2026-03-12T11:19:28.925Z [INFO]  
+2026-03-12T11:19:28.926Z [INFO] --- Start of group: configured settings: ---
+2026-03-12T11:19:28.926Z [INFO] --- End of group ---
+2026-03-12T11:19:29.062Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-12T11:19:29.065Z [INFO] --- End of group ---
+2026-03-12T11:19:30.112Z [INFO] CompactionProcessor: Utilization 12.7% (16301/128000 tokens) below threshold 80%
+2026-03-12T11:19:30.230Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-12T11:19:30.522Z [ERROR] error (Request-ID 10CE:151544:491A9CD:51D7B1C:69B2A140)
+2026-03-12T11:19:30.524Z [ERROR] {
+  "status": 402,
+  "headers": {},
+  "requestID": "00000-e57df82d-5b55-445c-85f7-b3ee85736b61",
+  "error": {
+    "message": "You have no quota",
+    "code": "quota_exceeded"
+  },
+  "code": "quota_exceeded",
+  "request_id": "00000-e57df82d-5b55-445c-85f7-b3ee85736b61",
+  "ghRequestId": "10CE:151544:491A9CD:51D7B1C:69B2A140",
+  "name": "CAPIError",
+  "message": "402 You have no quota",
+  "stack": "CAPIError: 402 You have no quota\n    at t.fromAPIError (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2618:949)\n    at cit.getCompletionWithTools (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2618:10974)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async e5e.getCompletionWithTools (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2634:2064)\n    at async t.runAgenticLoop (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:30170)\n    at async t.processQueuedItems (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:5114)\n    at async t.processQueue (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:898)\n    at async t.send (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2967:3496)\n    at async file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:4789:1510"
+}
+2026-03-12T11:19:30.525Z [ERROR] Retry after is not set. Giving up.
+2026-03-12T11:19:30.525Z [ERROR] error
+2026-03-12T11:19:30.525Z [ERROR] {
+  "status": 402,
+  "headers": {},
+  "requestID": "00000-e57df82d-5b55-445c-85f7-b3ee85736b61",
+  "error": {
+    "message": "You have no quota",
+    "code": "quota_exceeded"
+  },
+  "code": "quota_exceeded",
+  "request_id": "00000-e57df82d-5b55-445c-85f7-b3ee85736b61",
+  "ghRequestId": "10CE:151544:491A9CD:51D7B1C:69B2A140",
+  "name": "CAPIError",
+  "message": "402 You have no quota",
+  "stack": "CAPIError: 402 You have no quota\n    at t.fromAPIError (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2618:949)\n    at cit.getCompletionWithTools (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2618:10974)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async e5e.getCompletionWithTools (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2634:2064)\n    at async t.runAgenticLoop (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:30170)\n    at async t.processQueuedItems (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:5114)\n    at async t.processQueue (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:898)\n    at async t.send (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2967:3496)\n    at async file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:4789:1510"
+}
+2026-03-12T11:19:30.525Z [INFO] --- End of group ---
+2026-03-12T11:19:30.529Z [ERROR] Payment required error: CAPIError: 402 You have no quota
+2026-03-12T11:54:36.494Z [INFO] Using default model: gpt-5-mini
+2026-03-12T11:54:36.507Z [INFO]  
+2026-03-12T11:54:36.507Z [INFO] --- Start of group: configured settings: ---
+2026-03-12T11:54:36.507Z [INFO] --- End of group ---
+2026-03-12T11:54:36.510Z [ERROR] Failed to load memories for prompt: Error: GitHub repository name is required
+2026-03-12T11:54:37.135Z [INFO]  
+2026-03-12T11:54:37.135Z [INFO] --- Start of group: configured settings: ---
+2026-03-12T11:54:37.136Z [INFO] --- End of group ---
+2026-03-12T11:54:37.257Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-12T11:54:37.260Z [INFO] --- End of group ---
+2026-03-12T11:54:37.410Z [INFO] CompactionProcessor: Utilization 12.8% (16375/128000 tokens) below threshold 80%
+2026-03-12T11:54:37.481Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-12T11:54:37.781Z [ERROR] error (Request-ID 10F8:246C7F:2BE0F51:31212CE:69B2A97D)
+2026-03-12T11:54:37.782Z [ERROR] {
+  "status": 402,
+  "headers": {},
+  "requestID": "00000-79d3fb28-2b95-4d28-8ab0-52915c3d0703",
+  "error": {
+    "message": "You have no quota",
+    "code": "quota_exceeded"
+  },
+  "code": "quota_exceeded",
+  "request_id": "00000-79d3fb28-2b95-4d28-8ab0-52915c3d0703",
+  "ghRequestId": "10F8:246C7F:2BE0F51:31212CE:69B2A97D",
+  "name": "CAPIError",
+  "message": "402 You have no quota",
+  "stack": "CAPIError: 402 You have no quota\n    at t.fromAPIError (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2618:949)\n    at cit.getCompletionWithTools (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2618:10974)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async e5e.getCompletionWithTools (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2634:2064)\n    at async t.runAgenticLoop (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:30170)\n    at async t.processQueuedItems (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:5114)\n    at async t.processQueue (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:898)\n    at async t.send (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2967:3496)\n    at async file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:4789:1510"
+}
+2026-03-12T11:54:37.782Z [ERROR] Retry after is not set. Giving up.
+2026-03-12T11:54:37.782Z [ERROR] error
+2026-03-12T11:54:37.782Z [ERROR] {
+  "status": 402,
+  "headers": {},
+  "requestID": "00000-79d3fb28-2b95-4d28-8ab0-52915c3d0703",
+  "error": {
+    "message": "You have no quota",
+    "code": "quota_exceeded"
+  },
+  "code": "quota_exceeded",
+  "request_id": "00000-79d3fb28-2b95-4d28-8ab0-52915c3d0703",
+  "ghRequestId": "10F8:246C7F:2BE0F51:31212CE:69B2A97D",
+  "name": "CAPIError",
+  "message": "402 You have no quota",
+  "stack": "CAPIError: 402 You have no quota\n    at t.fromAPIError (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2618:949)\n    at cit.getCompletionWithTools (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2618:10974)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async e5e.getCompletionWithTools (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2634:2064)\n    at async t.runAgenticLoop (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:30170)\n    at async t.processQueuedItems (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:5114)\n    at async t.processQueue (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2969:898)\n    at async t.send (file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:2967:3496)\n    at async file:///home/brads/.copilot/pkg/linux-x64/1.0.4/app.js:4789:1510"
+}
+2026-03-12T11:54:37.782Z [INFO] --- End of group ---
+2026-03-12T11:54:37.783Z [ERROR] Payment required error: CAPIError: 402 You have no quota
+2026-03-12T12:12:03.008Z [ERROR] MCP transport for github-mcp-server closed
+2026-03-12T12:12:03.010Z [ERROR] MCP client for github-mcp-server closed

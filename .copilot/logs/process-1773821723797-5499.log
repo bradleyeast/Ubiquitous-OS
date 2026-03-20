@@ -1,0 +1,299 @@
+2026-03-18T08:15:24.909Z [INFO] Workspace initialized: 2d9da090-c83e-4c3f-86cb-942f56277b3d (checkpoints: 0)
+2026-03-18T08:15:24.944Z [INFO] Starting Copilot CLI: 1.0.7
+2026-03-18T08:15:24.944Z [INFO] Node.js version: v24.11.1
+2026-03-18T08:15:24.950Z [INFO] Registering foreground session: 2d9da090-c83e-4c3f-86cb-942f56277b3d
+2026-03-18T08:15:25.149Z [INFO] No update needed, current version is 1.0.7, fetched latest release is v1.0.7
+2026-03-18T08:15:25.577Z [INFO] Login status unknown
+2026-03-18T08:15:25.577Z [INFO] Registering foreground session: 2d9da090-c83e-4c3f-86cb-942f56277b3d
+2026-03-18T08:15:25.648Z [INFO] Remote session access enabled
+2026-03-18T08:15:26.860Z [INFO] Welcome bradleyeast!
+2026-03-18T08:15:26.919Z [ERROR] Starting remote MCP client for github-mcp-server with url: https://api.individual.githubcopilot.com/mcp/readonly
+2026-03-18T08:15:26.921Z [ERROR] Creating MCP client for github-mcp-server...
+2026-03-18T08:15:26.923Z [ERROR] Connecting MCP client for github-mcp-server...
+2026-03-18T08:15:26.972Z [INFO] Registering foreground session: 2d9da090-c83e-4c3f-86cb-942f56277b3d
+2026-03-18T08:15:27.562Z [INFO]  
+2026-03-18T08:15:27.563Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:15:27.563Z [INFO] --- End of group ---
+2026-03-18T08:15:31.113Z [INFO]  
+2026-03-18T08:15:31.113Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:15:31.113Z [INFO] --- End of group ---
+2026-03-18T08:15:31.284Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:15:31.284Z [INFO] --- End of group ---
+2026-03-18T08:15:31.285Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:15:31.349Z [ERROR] MCP client for github-mcp-server connected, took 4426ms
+2026-03-18T08:15:31.350Z [ERROR] Started MCP client for remote server github-mcp-server
+2026-03-18T08:15:31.356Z [ERROR] GitHub MCP server configured after authentication
+2026-03-18T08:15:40.108Z [INFO] --- End of group ---
+2026-03-18T08:15:40.128Z [INFO] Session named: "Create Brad OS Planning Issues"
+2026-03-18T08:19:16.444Z [INFO]  
+2026-03-18T08:19:16.444Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:19:16.444Z [INFO] --- End of group ---
+2026-03-18T08:19:16.448Z [ERROR] Failed to load memories for prompt: Error: GitHub repository name is required
+2026-03-18T08:19:16.900Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:19:16.901Z [INFO] --- End of group ---
+2026-03-18T08:19:17.100Z [INFO] CompactionProcessor: Utilization 48.4% (30974/64000 tokens) below threshold 80%
+2026-03-18T08:19:17.340Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:19:20.535Z [INFO] --- End of group ---
+2026-03-18T08:20:49.542Z [INFO]  
+2026-03-18T08:20:49.542Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:20:49.543Z [INFO] --- End of group ---
+2026-03-18T08:20:49.712Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:20:49.712Z [INFO] --- End of group ---
+2026-03-18T08:20:49.879Z [INFO] CompactionProcessor: Utilization 48.7% (31149/64000 tokens) below threshold 80%
+2026-03-18T08:20:50.132Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:20:52.953Z [INFO] --- End of group ---
+2026-03-18T08:21:04.994Z [INFO] CompactionProcessor: Utilization 48.8% (31260/64000 tokens) below threshold 80%
+2026-03-18T08:21:05.207Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:21:16.231Z [INFO] --- End of group ---
+2026-03-18T08:21:32.157Z [INFO] CompactionProcessor: Utilization 49.4% (31608/64000 tokens) below threshold 80%
+2026-03-18T08:21:32.457Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:21:35.501Z [INFO] --- End of group ---
+2026-03-18T08:22:17.209Z [INFO]  
+2026-03-18T08:22:17.209Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:22:17.209Z [INFO] --- End of group ---
+2026-03-18T08:22:17.427Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:22:17.429Z [INFO] --- End of group ---
+2026-03-18T08:22:17.651Z [INFO] CompactionProcessor: Utilization 49.7% (31782/64000 tokens) below threshold 80%
+2026-03-18T08:22:17.895Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:22:20.836Z [INFO] --- End of group ---
+2026-03-18T08:22:29.874Z [INFO] CompactionProcessor: Utilization 51.0% (32644/64000 tokens) below threshold 80%
+2026-03-18T08:22:30.186Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:22:33.291Z [INFO] --- End of group ---
+2026-03-18T08:26:40.073Z [INFO]  
+2026-03-18T08:26:40.073Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:26:40.073Z [INFO] --- End of group ---
+2026-03-18T08:26:40.787Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:26:40.789Z [INFO] --- End of group ---
+2026-03-18T08:26:40.993Z [INFO] CompactionProcessor: Utilization 51.3% (32820/64000 tokens) below threshold 80%
+2026-03-18T08:26:41.199Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:26:43.822Z [INFO] --- End of group ---
+2026-03-18T08:26:47.369Z [INFO] CompactionProcessor: Utilization 51.4% (32907/64000 tokens) below threshold 80%
+2026-03-18T08:26:47.601Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:26:54.145Z [INFO] --- End of group ---
+2026-03-18T08:27:03.576Z [INFO] CompactionProcessor: Utilization 51.7% (33071/64000 tokens) below threshold 80%
+2026-03-18T08:27:03.769Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:27:06.614Z [INFO] --- End of group ---
+2026-03-18T08:29:03.129Z [INFO]  
+2026-03-18T08:29:03.129Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:29:03.129Z [INFO] --- End of group ---
+2026-03-18T08:29:03.342Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:29:03.343Z [INFO] --- End of group ---
+2026-03-18T08:29:03.485Z [INFO] CompactionProcessor: Utilization 52.0% (33250/64000 tokens) below threshold 80%
+2026-03-18T08:29:03.762Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:29:06.590Z [INFO] --- End of group ---
+2026-03-18T08:29:06.593Z [INFO] Task tool invoked with agent_type: task, name: os-loader-utility-impl, description: Implement OS loader utility with simple GUI, mode: background
+2026-03-18T08:29:06.596Z [INFO] Started background agent with id: os-loader-utility-impl
+2026-03-18T08:29:06.692Z [INFO] CompactionProcessor: Utilization 52.3% (33466/64000 tokens) below threshold 80%
+2026-03-18T08:29:06.906Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:29:06.972Z [INFO] Custom agent "task" invoked with prompt: Implement a utility in the OS-loader repository that:
+- Safely loads and formats OS files for Raspberry Pi 3 boot from micro SD
+- Provides a simple, not confusing GUI for users to select OS files and format the SD card
+- Supports basic error handling and user feedback
+- Works on common desktop platforms (Windows, macOS, Linux)
+When finished, summarize what was created and any blockers.
+2026-03-18T08:29:06.976Z [INFO] Downgrading agent "task" model from "claude-haiku-4.5" (0.33x) to session model "gpt-4.1" (0x).
+2026-03-18T08:29:06.976Z [INFO]  
+2026-03-18T08:29:06.976Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:29:06.976Z [INFO] --- End of group ---
+2026-03-18T08:29:06.987Z [INFO] Custom agent "task" using tools: bash, write_bash, read_bash, stop_bash, list_bash, view, create, edit, web_fetch, report_intent, fetch_copilot_cli_documentation, sql, read_agent, list_agents, grep, glob, task, github-mcp-server-actions_get, github-mcp-server-actions_list, github-mcp-server-get_commit, github-mcp-server-get_copilot_space, github-mcp-server-get_file_contents, github-mcp-server-get_job_logs, github-mcp-server-issue_read, github-mcp-server-list_branches, github-mcp-server-list_commits, github-mcp-server-list_copilot_spaces, github-mcp-server-list_issues, github-mcp-server-list_pull_requests, github-mcp-server-pull_request_read, github-mcp-server-search_code, github-mcp-server-search_issues, github-mcp-server-search_pull_requests, github-mcp-server-search_repositories, github-mcp-server-search_users, mcp_reload, mcp_validate
+2026-03-18T08:29:06.994Z [INFO] --- Start of group: git rev-parse HEAD ---
+2026-03-18T08:29:07.086Z [ERROR] Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:29:07.086Z [INFO] --- End of group ---
+2026-03-18T08:29:07.088Z [ERROR] Failed to get current commit hash: GitError: protection rule git error: Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:29:07.488Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:29:07.491Z [INFO] --- End of group ---
+2026-03-18T08:29:07.642Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:29:10.736Z [INFO] --- End of group ---
+2026-03-18T08:29:12.478Z [INFO] --- End of group ---
+2026-03-18T08:29:12.484Z [INFO] Task tool invoked with agent_type: explore, name: os-loader-explore, description: Explore OS-loader repo
+2026-03-18T08:29:12.639Z [INFO] Custom agent "explore" invoked with prompt: Find main entry point, current utilities, and any GUI code. Summarize how OS files are loaded/formatted, and platform support.
+2026-03-18T08:29:12.640Z [INFO] Downgrading agent "explore" model from "claude-haiku-4.5" (0.33x) to session model "gpt-4.1" (0x).
+2026-03-18T08:29:12.640Z [INFO]  
+2026-03-18T08:29:12.640Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:29:12.640Z [INFO] --- End of group ---
+2026-03-18T08:29:12.647Z [INFO] Custom agent "explore" using tools: grep, glob, view, bash, read_bash, stop_bash, github-mcp-server-get_commit, github-mcp-server-get_file_contents, github-mcp-server-issue_read, github-mcp-server-get_copilot_space, github-mcp-server-list_copilot_spaces, github-mcp-server-list_branches, github-mcp-server-list_commits, github-mcp-server-list_issues, github-mcp-server-list_pull_requests, github-mcp-server-search_code, github-mcp-server-search_issues, github-mcp-server-search_repositories
+2026-03-18T08:29:12.648Z [INFO] --- Start of group: git rev-parse HEAD ---
+2026-03-18T08:29:12.700Z [ERROR] Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:29:12.700Z [INFO] --- End of group ---
+2026-03-18T08:29:12.701Z [ERROR] Failed to get current commit hash: GitError: protection rule git error: Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:29:13.064Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:29:13.066Z [INFO] --- End of group ---
+2026-03-18T08:29:13.165Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:29:16.145Z [INFO] --- End of group ---
+2026-03-18T08:29:17.348Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:29:31.797Z [INFO] --- End of group ---
+2026-03-18T08:29:31.802Z [INFO] --- Start of group: git rev-parse HEAD ---
+2026-03-18T08:29:31.919Z [ERROR] Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:29:31.919Z [INFO] --- End of group ---
+2026-03-18T08:29:31.920Z [ERROR] Failed to get current commit hash: GitError: protection rule git error: Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:29:32.030Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:29:35.915Z [INFO] --- End of group ---
+2026-03-18T08:29:35.917Z [INFO] --- Start of group: git rev-parse HEAD ---
+2026-03-18T08:29:36.049Z [ERROR] Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:29:36.049Z [INFO] --- End of group ---
+2026-03-18T08:29:36.049Z [ERROR] Failed to get current commit hash: GitError: protection rule git error: Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:29:36.052Z [INFO] System notification: Agent "os-loader-utility-impl" (task) has completed successfully. Use read_agent...
+2026-03-18T08:29:36.060Z [INFO]  
+2026-03-18T08:29:36.060Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:29:36.060Z [INFO] --- End of group ---
+2026-03-18T08:29:36.380Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:29:36.382Z [INFO] --- End of group ---
+2026-03-18T08:29:36.529Z [INFO] CompactionProcessor: Utilization 52.5% (33571/64000 tokens) below threshold 80%
+2026-03-18T08:29:36.740Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:29:40.814Z [INFO] --- End of group ---
+2026-03-18T08:29:40.936Z [INFO] CompactionProcessor: Utilization 52.9% (33856/64000 tokens) below threshold 80%
+2026-03-18T08:29:41.202Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:29:43.654Z [INFO] --- End of group ---
+2026-03-18T08:34:45.374Z [INFO]  
+2026-03-18T08:34:45.374Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:34:45.374Z [INFO] --- End of group ---
+2026-03-18T08:34:46.025Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:34:46.027Z [INFO] --- End of group ---
+2026-03-18T08:34:46.315Z [INFO] CompactionProcessor: Utilization 53.2% (34017/64000 tokens) below threshold 80%
+2026-03-18T08:34:46.534Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:34:49.033Z [INFO] --- End of group ---
+2026-03-18T08:34:49.035Z [INFO] Task tool invoked with agent_type: task, name: os-loader-electron-gui-impl, description: Create Electron GUI for OS-loader utility, mode: background
+2026-03-18T08:34:49.035Z [INFO] Started background agent with id: os-loader-electron-gui-impl
+2026-03-18T08:34:49.035Z [INFO] Custom agent "task" invoked with prompt: Create a cross-platform Electron GUI in the OS-loader repository. The GUI should:
+- Allow users to select OS files
+- Format the micro SD card for Raspberry Pi 3 boot
+- Provide clear, simple controls and user feedback
+- Integrate with existing CLI utilities if possible
+When finished, summarize what was created and any blockers.
+2026-03-18T08:34:49.036Z [INFO] Downgrading agent "task" model from "claude-haiku-4.5" (0.33x) to session model "gpt-4.1" (0x).
+2026-03-18T08:34:49.036Z [INFO]  
+2026-03-18T08:34:49.036Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:34:49.036Z [INFO] --- End of group ---
+2026-03-18T08:34:49.039Z [INFO] Custom agent "task" using tools: bash, write_bash, read_bash, stop_bash, list_bash, view, create, edit, web_fetch, report_intent, fetch_copilot_cli_documentation, sql, read_agent, list_agents, grep, glob, task, github-mcp-server-actions_get, github-mcp-server-actions_list, github-mcp-server-get_commit, github-mcp-server-get_copilot_space, github-mcp-server-get_file_contents, github-mcp-server-get_job_logs, github-mcp-server-issue_read, github-mcp-server-list_branches, github-mcp-server-list_commits, github-mcp-server-list_copilot_spaces, github-mcp-server-list_issues, github-mcp-server-list_pull_requests, github-mcp-server-pull_request_read, github-mcp-server-search_code, github-mcp-server-search_issues, github-mcp-server-search_pull_requests, github-mcp-server-search_repositories, github-mcp-server-search_users, mcp_reload, mcp_validate
+2026-03-18T08:34:49.040Z [INFO] --- Start of group: git rev-parse HEAD ---
+2026-03-18T08:34:49.225Z [INFO] CompactionProcessor: Utilization 53.5% (34216/64000 tokens) below threshold 80%
+2026-03-18T08:34:49.414Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:34:49.450Z [ERROR] Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:34:49.450Z [INFO] --- End of group ---
+2026-03-18T08:34:49.450Z [ERROR] Failed to get current commit hash: GitError: protection rule git error: Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:34:49.540Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:34:49.541Z [INFO] --- End of group ---
+2026-03-18T08:34:49.670Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:34:51.039Z [INFO] --- End of group ---
+2026-03-18T08:34:51.379Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:34:51.740Z [INFO] --- End of group ---
+2026-03-18T08:34:52.823Z [INFO] --- End of group ---
+2026-03-18T08:34:53.199Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:34:54.933Z [INFO] --- End of group ---
+2026-03-18T08:34:55.300Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:34:57.416Z [INFO] --- End of group ---
+2026-03-18T08:34:57.710Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:34:58.816Z [INFO] --- End of group ---
+2026-03-18T08:34:59.136Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:00.862Z [INFO] --- End of group ---
+2026-03-18T08:35:01.098Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:02.187Z [INFO] --- End of group ---
+2026-03-18T08:35:02.341Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:04.096Z [INFO] --- End of group ---
+2026-03-18T08:35:04.362Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:05.524Z [INFO] --- End of group ---
+2026-03-18T08:35:05.785Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:07.184Z [INFO] --- End of group ---
+2026-03-18T08:35:07.416Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:09.241Z [INFO] --- End of group ---
+2026-03-18T08:35:09.528Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:10.677Z [INFO] --- End of group ---
+2026-03-18T08:35:10.956Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:12.096Z [INFO] --- End of group ---
+2026-03-18T08:35:12.396Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:13.771Z [INFO] --- End of group ---
+2026-03-18T08:35:14.032Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:15.532Z [INFO] --- End of group ---
+2026-03-18T08:35:15.819Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:17.592Z [INFO] --- End of group ---
+2026-03-18T08:35:17.776Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:19.089Z [INFO] --- End of group ---
+2026-03-18T08:35:19.371Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:20.783Z [INFO] --- End of group ---
+2026-03-18T08:35:21.038Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:22.299Z [INFO] --- End of group ---
+2026-03-18T08:35:22.604Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:24.027Z [INFO] --- End of group ---
+2026-03-18T08:35:24.295Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:25.557Z [INFO] --- End of group ---
+2026-03-18T08:35:25.730Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:27.847Z [INFO] --- End of group ---
+2026-03-18T08:35:27.850Z [INFO] --- Start of group: git rev-parse HEAD ---
+2026-03-18T08:35:27.925Z [ERROR] Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:35:27.925Z [INFO] --- End of group ---
+2026-03-18T08:35:27.925Z [ERROR] Failed to get current commit hash: GitError: protection rule git error: Command failed with exit code 128: git rev-parse HEAD
+2026-03-18T08:35:27.929Z [INFO] System notification: Agent "os-loader-electron-gui-impl" (task) has completed successfully. Use read_...
+2026-03-18T08:35:27.936Z [INFO]  
+2026-03-18T08:35:27.936Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:35:27.936Z [INFO] --- End of group ---
+2026-03-18T08:35:28.243Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:35:28.245Z [INFO] --- End of group ---
+2026-03-18T08:35:28.405Z [INFO] CompactionProcessor: Utilization 53.6% (34321/64000 tokens) below threshold 80%
+2026-03-18T08:35:28.700Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:30.313Z [INFO] --- End of group ---
+2026-03-18T08:35:30.447Z [INFO] CompactionProcessor: Utilization 53.9% (34489/64000 tokens) below threshold 80%
+2026-03-18T08:35:30.707Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:35:32.994Z [INFO] --- End of group ---
+2026-03-18T08:36:06.103Z [INFO]  
+2026-03-18T08:36:06.103Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:36:06.103Z [INFO] --- End of group ---
+2026-03-18T08:36:06.399Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:36:06.400Z [INFO] --- End of group ---
+2026-03-18T08:36:06.527Z [INFO] CompactionProcessor: Utilization 54.1% (34638/64000 tokens) below threshold 80%
+2026-03-18T08:36:06.767Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:36:09.597Z [INFO] --- End of group ---
+2026-03-18T08:36:11.250Z [INFO] CompactionProcessor: Utilization 54.3% (34753/64000 tokens) below threshold 80%
+2026-03-18T08:36:11.547Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:36:13.762Z [INFO] --- End of group ---
+2026-03-18T08:36:33.406Z [INFO]  
+2026-03-18T08:36:33.406Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:36:33.406Z [INFO] --- End of group ---
+2026-03-18T08:36:33.820Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:36:33.822Z [INFO] --- End of group ---
+2026-03-18T08:36:33.979Z [INFO] CompactionProcessor: Utilization 54.5% (34908/64000 tokens) below threshold 80%
+2026-03-18T08:36:34.204Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:36:36.604Z [INFO] --- End of group ---
+2026-03-18T08:39:25.873Z [INFO] CompactionProcessor: Utilization 54.9% (35126/64000 tokens) below threshold 80%
+2026-03-18T08:39:26.077Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:39:31.111Z [INFO] --- End of group ---
+2026-03-18T08:39:31.129Z [INFO]  
+2026-03-18T08:39:31.129Z [INFO] --- Start of group: configured settings: ---
+2026-03-18T08:39:31.129Z [INFO] --- End of group ---
+2026-03-18T08:39:31.399Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-18T08:39:31.400Z [INFO] --- End of group ---
+2026-03-18T08:39:31.597Z [INFO] CompactionProcessor: Utilization 56.0% (35808/64000 tokens) below threshold 80%
+2026-03-18T08:39:31.871Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:39:41.271Z [INFO] --- End of group ---
+2026-03-18T08:39:41.437Z [ERROR] Language.query is deprecated. Use new Query(language, source) instead.
+
+2026-03-18T08:40:21.656Z [INFO] CompactionProcessor: Utilization 57.2% (36619/64000 tokens) below threshold 80%
+2026-03-18T08:40:21.896Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:40:25.241Z [INFO] --- End of group ---
+2026-03-18T08:40:55.833Z [INFO] CompactionProcessor: Utilization 57.6% (36886/64000 tokens) below threshold 80%
+2026-03-18T08:40:56.190Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:40:57.948Z [INFO] --- End of group ---
+2026-03-18T08:41:08.144Z [INFO] CompactionProcessor: Utilization 57.9% (37048/64000 tokens) below threshold 80%
+2026-03-18T08:41:08.403Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:41:12.921Z [INFO] --- End of group ---
+2026-03-18T08:41:21.484Z [INFO] System notification: Shell command "Update package.json, commit Electron GUI files, and push to OS-lo...
+2026-03-18T08:41:21.668Z [INFO] CompactionProcessor: Utilization 58.2% (37234/64000 tokens) below threshold 80%
+2026-03-18T08:41:21.934Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:41:24.247Z [INFO] --- End of group ---
+2026-03-18T08:41:24.413Z [INFO] CompactionProcessor: Utilization 58.4% (37370/64000 tokens) below threshold 80%
+2026-03-18T08:41:24.698Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:41:27.263Z [INFO] --- End of group ---
+2026-03-18T08:41:27.880Z [INFO] CompactionProcessor: Utilization 58.7% (37598/64000 tokens) below threshold 80%
+2026-03-18T08:41:28.140Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:41:30.306Z [INFO] --- End of group ---
+2026-03-18T08:42:00.671Z [INFO] CompactionProcessor: Utilization 64.4% (41215/64000 tokens) below threshold 80%
+2026-03-18T08:42:00.980Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:42:02.003Z [INFO] System notification: Shell command "Retry push to OS-loader main branch" (shellId: 7) has exited with...
+2026-03-18T08:42:03.296Z [INFO] --- End of group ---
+2026-03-18T08:42:03.447Z [INFO] CompactionProcessor: Utilization 72.8% (46615/64000 tokens) below threshold 80%
+2026-03-18T08:42:03.766Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:42:06.679Z [INFO] --- End of group ---
+2026-03-18T08:42:07.362Z [INFO] CompactionProcessor: Utilization 73.3% (46895/64000 tokens) below threshold 80%
+2026-03-18T08:42:07.723Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-18T08:42:10.456Z [INFO] --- End of group ---
+2026-03-19T09:30:37.788Z [ERROR] MCP transport for github-mcp-server closed
+2026-03-19T09:30:37.789Z [ERROR] MCP client for github-mcp-server closed

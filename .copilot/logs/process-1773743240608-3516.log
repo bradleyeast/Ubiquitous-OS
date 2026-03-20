@@ -1,0 +1,272 @@
+2026-03-17T10:27:20.973Z [INFO] Completing 1 orphaned tool calls.
+2026-03-17T10:27:21.012Z [INFO] Workspace initialized: d37ecca6-c98f-4cd5-8242-2cbac5b0755d (checkpoints: 0)
+2026-03-17T10:27:21.033Z [INFO] Starting Copilot CLI: 1.0.6
+2026-03-17T10:27:21.033Z [INFO] Node.js version: v24.11.1
+2026-03-17T10:27:21.036Z [INFO] Registering foreground session: d37ecca6-c98f-4cd5-8242-2cbac5b0755d
+2026-03-17T10:27:21.401Z [INFO] Login status unknown
+2026-03-17T10:27:21.401Z [INFO] Registering foreground session: d37ecca6-c98f-4cd5-8242-2cbac5b0755d
+2026-03-17T10:27:21.432Z [INFO] Remote session access enabled
+2026-03-17T10:27:21.796Z [INFO] Welcome bradleyeast!
+2026-03-17T10:27:21.857Z [ERROR] Starting remote MCP client for github-mcp-server with url: https://api.individual.githubcopilot.com/mcp/readonly
+2026-03-17T10:27:21.857Z [ERROR] Creating MCP client for github-mcp-server...
+2026-03-17T10:27:21.860Z [ERROR] Connecting MCP client for github-mcp-server...
+2026-03-17T10:27:21.945Z [INFO] Registering foreground session: d37ecca6-c98f-4cd5-8242-2cbac5b0755d
+2026-03-17T10:27:22.142Z [INFO] No update needed, current version is 1.0.6, fetched latest release is v1.0.6
+2026-03-17T10:27:22.362Z [INFO]  
+2026-03-17T10:27:22.363Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:27:22.363Z [INFO] --- End of group ---
+2026-03-17T10:27:25.780Z [ERROR] MCP client for github-mcp-server connected, took 3920ms
+2026-03-17T10:27:25.781Z [ERROR] Started MCP client for remote server github-mcp-server
+2026-03-17T10:27:25.783Z [ERROR] GitHub MCP server configured after authentication
+2026-03-17T10:27:25.791Z [INFO]  
+2026-03-17T10:27:25.791Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:27:25.792Z [INFO] --- End of group ---
+2026-03-17T10:27:25.964Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:27:25.964Z [INFO] --- End of group ---
+2026-03-17T10:27:25.965Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:27:28.954Z [INFO] --- End of group ---
+2026-03-17T10:27:28.960Z [INFO] Session named: "Create Idea Factory Repository"
+2026-03-17T10:27:45.650Z [INFO]  
+2026-03-17T10:27:45.650Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:27:45.650Z [INFO] --- End of group ---
+2026-03-17T10:27:45.653Z [ERROR] Failed to load memories for prompt: Error: GitHub repository name is required
+2026-03-17T10:27:45.826Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:27:45.829Z [INFO] --- End of group ---
+2026-03-17T10:27:46.056Z [INFO] CompactionProcessor: Utilization 42.3% (27078/64000 tokens) below threshold 80%
+2026-03-17T10:27:46.363Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:27:49.903Z [INFO] --- End of group ---
+2026-03-17T10:28:26.249Z [INFO] CompactionProcessor: Utilization 42.6% (27271/64000 tokens) below threshold 80%
+2026-03-17T10:28:26.575Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:28:28.404Z [INFO] --- End of group ---
+2026-03-17T10:28:33.759Z [INFO]  
+2026-03-17T10:28:33.759Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:28:33.759Z [INFO] --- End of group ---
+2026-03-17T10:28:33.887Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:28:33.888Z [INFO] --- End of group ---
+2026-03-17T10:28:34.052Z [INFO] CompactionProcessor: Utilization 42.8% (27381/64000 tokens) below threshold 80%
+2026-03-17T10:28:34.384Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:28:39.807Z [INFO] --- End of group ---
+2026-03-17T10:29:00.004Z [INFO] CompactionProcessor: Utilization 45.0% (28784/64000 tokens) below threshold 80%
+2026-03-17T10:29:00.237Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:29:01.852Z [INFO] System notification: Shell command "Remove .NET SDK 8.0 and install .NET SDK 11.0 using apt" (shellId...
+2026-03-17T10:29:04.050Z [INFO] --- End of group ---
+2026-03-17T10:29:04.216Z [INFO] CompactionProcessor: Utilization 45.1% (28865/64000 tokens) below threshold 80%
+2026-03-17T10:29:04.463Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:29:06.984Z [INFO] --- End of group ---
+2026-03-17T10:35:16.497Z [INFO]  
+2026-03-17T10:35:16.497Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:35:16.497Z [INFO] --- End of group ---
+2026-03-17T10:35:17.197Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:35:17.201Z [INFO] --- End of group ---
+2026-03-17T10:35:17.497Z [INFO] CompactionProcessor: Utilization 45.4% (29067/64000 tokens) below threshold 80%
+2026-03-17T10:35:17.806Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:35:24.708Z [INFO] --- End of group ---
+2026-03-17T10:35:25.909Z [INFO] CompactionProcessor: Utilization 45.8% (29290/64000 tokens) below threshold 80%
+2026-03-17T10:35:26.330Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:35:28.051Z [INFO] --- End of group ---
+2026-03-17T10:35:28.441Z [INFO] CompactionProcessor: Utilization 45.9% (29355/64000 tokens) below threshold 80%
+2026-03-17T10:35:28.964Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:35:31.272Z [INFO] --- End of group ---
+2026-03-17T10:35:31.643Z [INFO] CompactionProcessor: Utilization 46.2% (29547/64000 tokens) below threshold 80%
+2026-03-17T10:35:32.110Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:35:33.803Z [INFO] --- End of group ---
+2026-03-17T10:35:34.019Z [INFO] CompactionProcessor: Utilization 46.3% (29624/64000 tokens) below threshold 80%
+2026-03-17T10:35:34.302Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:35:37.116Z [INFO] --- End of group ---
+2026-03-17T10:36:01.734Z [INFO]  
+2026-03-17T10:36:01.734Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:36:01.735Z [INFO] --- End of group ---
+2026-03-17T10:36:01.870Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:36:01.871Z [INFO] --- End of group ---
+2026-03-17T10:36:02.077Z [INFO] CompactionProcessor: Utilization 46.4% (29706/64000 tokens) below threshold 80%
+2026-03-17T10:36:02.492Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:36:04.991Z [INFO] --- End of group ---
+2026-03-17T10:36:05.378Z [INFO] CompactionProcessor: Utilization 46.9% (29990/64000 tokens) below threshold 80%
+2026-03-17T10:36:05.706Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:36:08.406Z [INFO] --- End of group ---
+2026-03-17T10:36:51.578Z [INFO]  
+2026-03-17T10:36:51.578Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:36:51.578Z [INFO] --- End of group ---
+2026-03-17T10:36:51.733Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:36:51.734Z [INFO] --- End of group ---
+2026-03-17T10:36:52.010Z [INFO] CompactionProcessor: Utilization 47.1% (30119/64000 tokens) below threshold 80%
+2026-03-17T10:36:52.411Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:36:55.228Z [INFO] --- End of group ---
+2026-03-17T10:39:38.315Z [INFO]  
+2026-03-17T10:39:38.315Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:39:38.315Z [INFO] --- End of group ---
+2026-03-17T10:39:38.710Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:39:38.710Z [INFO] --- End of group ---
+2026-03-17T10:39:38.900Z [INFO] CompactionProcessor: Utilization 47.3% (30272/64000 tokens) below threshold 80%
+2026-03-17T10:39:39.301Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:39:54.809Z [INFO] --- End of group ---
+2026-03-17T10:39:54.999Z [INFO] CompactionProcessor: Utilization 48.0% (30707/64000 tokens) below threshold 80%
+2026-03-17T10:39:55.265Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:40:00.222Z [INFO] --- End of group ---
+2026-03-17T10:40:00.834Z [INFO] CompactionProcessor: Utilization 48.1% (30803/64000 tokens) below threshold 80%
+2026-03-17T10:40:01.151Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:40:09.500Z [INFO] --- End of group ---
+2026-03-17T10:40:09.646Z [INFO] CompactionProcessor: Utilization 48.6% (31091/64000 tokens) below threshold 80%
+2026-03-17T10:40:09.914Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:40:13.609Z [INFO] --- End of group ---
+2026-03-17T10:40:39.644Z [INFO]  
+2026-03-17T10:40:39.644Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:40:39.644Z [INFO] --- End of group ---
+2026-03-17T10:40:39.781Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:40:39.782Z [INFO] --- End of group ---
+2026-03-17T10:40:39.913Z [INFO] CompactionProcessor: Utilization 48.8% (31208/64000 tokens) below threshold 80%
+2026-03-17T10:40:40.217Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:40:43.377Z [INFO] --- End of group ---
+2026-03-17T10:40:43.552Z [INFO] CompactionProcessor: Utilization 49.0% (31360/64000 tokens) below threshold 80%
+2026-03-17T10:40:43.838Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:40:47.356Z [INFO] --- End of group ---
+2026-03-17T10:41:15.274Z [INFO]  
+2026-03-17T10:41:15.275Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:41:15.275Z [INFO] --- End of group ---
+2026-03-17T10:41:15.508Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:41:15.509Z [INFO] --- End of group ---
+2026-03-17T10:41:15.688Z [INFO] CompactionProcessor: Utilization 49.2% (31483/64000 tokens) below threshold 80%
+2026-03-17T10:41:15.954Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:41:19.117Z [INFO] --- End of group ---
+2026-03-17T10:41:50.687Z [INFO]  
+2026-03-17T10:41:50.687Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:41:50.687Z [INFO] --- End of group ---
+2026-03-17T10:41:50.982Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:41:50.982Z [INFO] --- End of group ---
+2026-03-17T10:41:51.136Z [INFO] CompactionProcessor: Utilization 49.4% (31641/64000 tokens) below threshold 80%
+2026-03-17T10:41:51.454Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:41:55.630Z [INFO] --- End of group ---
+2026-03-17T10:42:05.556Z [INFO]  
+2026-03-17T10:42:05.557Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:42:05.557Z [INFO] --- End of group ---
+2026-03-17T10:42:05.679Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:42:05.679Z [INFO] --- End of group ---
+2026-03-17T10:42:05.847Z [INFO] CompactionProcessor: Utilization 49.8% (31842/64000 tokens) below threshold 80%
+2026-03-17T10:42:06.155Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:42:07.940Z [INFO] --- End of group ---
+2026-03-17T10:42:08.138Z [INFO] CompactionProcessor: Utilization 50.0% (32009/64000 tokens) below threshold 80%
+2026-03-17T10:42:08.489Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:42:10.487Z [INFO] --- End of group ---
+2026-03-17T10:42:41.016Z [INFO]  
+2026-03-17T10:42:41.016Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:42:41.017Z [INFO] --- End of group ---
+2026-03-17T10:42:41.157Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:42:41.158Z [INFO] --- End of group ---
+2026-03-17T10:42:41.652Z [INFO] CompactionProcessor: Utilization 50.2% (32132/64000 tokens) below threshold 80%
+2026-03-17T10:42:42.136Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:42:46.325Z [INFO] --- End of group ---
+2026-03-17T10:42:46.543Z [INFO] CompactionProcessor: Utilization 50.7% (32419/64000 tokens) below threshold 80%
+2026-03-17T10:42:46.820Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:42:49.290Z [INFO] --- End of group ---
+2026-03-17T10:43:44.311Z [INFO]  
+2026-03-17T10:43:44.311Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:43:44.311Z [INFO] --- End of group ---
+2026-03-17T10:43:44.449Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:43:44.449Z [INFO] --- End of group ---
+2026-03-17T10:43:44.593Z [INFO] CompactionProcessor: Utilization 50.9% (32545/64000 tokens) below threshold 80%
+2026-03-17T10:43:45.053Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:43:53.970Z [INFO] --- End of group ---
+2026-03-17T10:43:57.638Z [INFO] CompactionProcessor: Utilization 51.6% (33001/64000 tokens) below threshold 80%
+2026-03-17T10:43:58.001Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:44:04.659Z [INFO] --- End of group ---
+2026-03-17T10:50:14.287Z [INFO]  
+2026-03-17T10:50:14.287Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:50:14.287Z [INFO] --- End of group ---
+2026-03-17T10:50:15.634Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:50:15.635Z [INFO] --- End of group ---
+2026-03-17T10:50:25.902Z [INFO] CompactionProcessor: Utilization 52.0% (33298/64000 tokens) below threshold 80%
+2026-03-17T10:50:27.283Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:50:33.375Z [INFO] --- End of group ---
+2026-03-17T10:50:33.668Z [INFO] CompactionProcessor: Utilization 52.7% (33707/64000 tokens) below threshold 80%
+2026-03-17T10:50:33.959Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:50:36.069Z [INFO] --- End of group ---
+2026-03-17T10:50:50.235Z [INFO]  
+2026-03-17T10:50:50.235Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:50:50.235Z [INFO] --- End of group ---
+2026-03-17T10:50:50.446Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:50:50.447Z [INFO] --- End of group ---
+2026-03-17T10:50:50.689Z [INFO] CompactionProcessor: Utilization 52.8% (33824/64000 tokens) below threshold 80%
+2026-03-17T10:50:51.160Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:50:54.341Z [INFO] --- End of group ---
+2026-03-17T10:50:54.894Z [INFO] CompactionProcessor: Utilization 53.2% (34026/64000 tokens) below threshold 80%
+2026-03-17T10:50:55.488Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:50:57.425Z [INFO] --- End of group ---
+2026-03-17T10:51:06.951Z [INFO]  
+2026-03-17T10:51:06.951Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:51:06.951Z [INFO] --- End of group ---
+2026-03-17T10:51:07.156Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:51:07.158Z [INFO] --- End of group ---
+2026-03-17T10:51:07.876Z [INFO] CompactionProcessor: Utilization 53.3% (34131/64000 tokens) below threshold 80%
+2026-03-17T10:51:09.256Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:51:14.881Z [INFO] --- End of group ---
+2026-03-17T10:54:07.533Z [INFO]  
+2026-03-17T10:54:07.534Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:54:07.534Z [INFO] --- End of group ---
+2026-03-17T10:54:08.269Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:54:08.282Z [INFO] --- End of group ---
+2026-03-17T10:54:10.951Z [INFO] CompactionProcessor: Utilization 53.5% (34223/64000 tokens) below threshold 80%
+2026-03-17T10:54:11.534Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:54:13.458Z [INFO] --- End of group ---
+2026-03-17T10:54:14.919Z [INFO] CompactionProcessor: Utilization 53.8% (34432/64000 tokens) below threshold 80%
+2026-03-17T10:54:15.371Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:54:17.492Z [INFO] --- End of group ---
+2026-03-17T10:56:50.123Z [INFO]  
+2026-03-17T10:56:50.124Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:56:50.124Z [INFO] --- End of group ---
+2026-03-17T10:56:50.985Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:56:50.991Z [INFO] --- End of group ---
+2026-03-17T10:56:51.916Z [INFO] CompactionProcessor: Utilization 54.0% (34580/64000 tokens) below threshold 80%
+2026-03-17T10:56:52.366Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:56:54.436Z [INFO] --- End of group ---
+2026-03-17T10:56:55.470Z [INFO] CompactionProcessor: Utilization 54.3% (34764/64000 tokens) below threshold 80%
+2026-03-17T10:56:55.857Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:56:58.138Z [INFO] --- End of group ---
+2026-03-17T10:57:03.793Z [INFO] CompactionProcessor: Utilization 55.2% (35310/64000 tokens) below threshold 80%
+2026-03-17T10:57:04.163Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:57:06.542Z [INFO] --- End of group ---
+2026-03-17T10:58:30.754Z [INFO]  
+2026-03-17T10:58:30.754Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T10:58:30.754Z [INFO] --- End of group ---
+2026-03-17T10:58:30.906Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T10:58:30.907Z [INFO] --- End of group ---
+2026-03-17T10:58:31.180Z [INFO] CompactionProcessor: Utilization 55.4% (35426/64000 tokens) below threshold 80%
+2026-03-17T10:58:31.734Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:58:33.756Z [INFO] --- End of group ---
+2026-03-17T10:58:34.489Z [INFO] CompactionProcessor: Utilization 55.6% (35574/64000 tokens) below threshold 80%
+2026-03-17T10:58:34.987Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T10:58:37.357Z [INFO] --- End of group ---
+2026-03-17T11:00:22.614Z [INFO]  
+2026-03-17T11:00:22.614Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T11:00:22.614Z [INFO] --- End of group ---
+2026-03-17T11:00:22.759Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T11:00:22.760Z [INFO] --- End of group ---
+2026-03-17T11:00:23.718Z [INFO] CompactionProcessor: Utilization 55.8% (35716/64000 tokens) below threshold 80%
+2026-03-17T11:00:25.472Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T11:00:30.658Z [INFO] --- End of group ---
+2026-03-17T11:00:31.149Z [INFO] CompactionProcessor: Utilization 56.2% (35968/64000 tokens) below threshold 80%
+2026-03-17T11:00:31.960Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T11:00:34.083Z [INFO] --- End of group ---
+2026-03-17T11:00:43.969Z [INFO]  
+2026-03-17T11:00:43.969Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T11:00:43.969Z [INFO] --- End of group ---
+2026-03-17T11:00:44.099Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T11:00:44.099Z [INFO] --- End of group ---
+2026-03-17T11:00:44.264Z [INFO] CompactionProcessor: Utilization 56.4% (36074/64000 tokens) below threshold 80%
+2026-03-17T11:00:44.630Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T11:00:48.674Z [INFO] --- End of group ---
+2026-03-17T11:00:49.595Z [INFO] CompactionProcessor: Utilization 56.9% (36446/64000 tokens) below threshold 80%
+2026-03-17T11:00:50.429Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T11:00:52.248Z [INFO] --- End of group ---
+2026-03-17T11:01:13.188Z [INFO]  
+2026-03-17T11:01:13.188Z [INFO] --- Start of group: configured settings: ---
+2026-03-17T11:01:13.188Z [INFO] --- End of group ---
+2026-03-17T11:01:13.340Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-17T11:01:13.341Z [INFO] --- End of group ---
+2026-03-17T11:01:13.658Z [INFO] CompactionProcessor: Utilization 57.1% (36555/64000 tokens) below threshold 80%
+2026-03-17T11:01:14.144Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T11:01:19.612Z [INFO] --- End of group ---
+2026-03-17T11:01:20.178Z [INFO] CompactionProcessor: Utilization 58.0% (37092/64000 tokens) below threshold 80%
+2026-03-17T11:01:20.672Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-17T11:01:23.022Z [INFO] --- End of group ---
+2026-03-18T08:11:10.223Z [ERROR] MCP transport for github-mcp-server closed
+2026-03-18T08:11:10.233Z [ERROR] MCP client for github-mcp-server closed

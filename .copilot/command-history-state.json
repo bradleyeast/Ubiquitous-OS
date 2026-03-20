@@ -1,0 +1,29 @@
+{
+  "commandHistory": [
+    "please commit the changes to the OS loader",
+    "#",
+    "/update",
+    "/model",
+    "/agent",
+    "nope, just as long as its simple and it works.",
+    "it hasnt ben clones, clone it please.",
+    "/tasks",
+    "sounds good",
+    "as long as the loader works, and has a not too confusing gui, i dont mind what it looks like",
+    "please create a seperate repo, called OS loader, that can safely load and format the OS files so they can be loaded on boot from the micro SD",
+    "push to main branch, the repo should be empty untill you put stuff in it",
+    "https://github.com/bradleyeast/Ubiquitous-OS",
+    "please deploy it to the repo",
+    "generate it from scratch, please keep gradualy improving the OS untill cancelled by the user or has a functioning, very basic, OS.",
+    "if there is missing os code, can you just get an agent to make the os code?",
+    "/plan please create a several planning issues on the brad os github repo including, basic implementation of an os for the raspery pi 3, with:\n\nmemory allocation\nstorage managment\nkeyboard input\nsimple console-type UI (dosent run anything yet, just prints the keyboard input)\nhave the UI post via the hdmi port",
+    "please create a several planning issues on the brad os github repo including, basic implementation of an os for the raspery pi 3, with:\n\nmemory allocation\nstorage managment\nkeyboard input\nsimple console-type UI (dosent run anything yet, just prints the keyboard input)\nhave the UI post via the hdmi port",
+    "/exit",
+    "/npm install\nnode src/issue-worker.js \\\n  --repo owner/repository \\\n  --issue 123 \\\n  --specialization backend \\\n  --model gpt-5.3-codex",
+    "/ npm install\nnode src/issue-worker.js \\\n  --repo owner/repository \\\n  --issue 123 \\\n  --specialization backend \\\n  --model gpt-5.3-codex",
+    "/experimental",
+    "https://github.com/login/device",
+    "please create a github repsotiory called BradOS",
+    "/login"
+  ]
+}

@@ -1,0 +1,60 @@
+2026-03-20T10:36:16.756Z [INFO] Creating new session with provided ID: da3e72aa-c809-49db-8637-7e425b9c1122
+2026-03-20T10:36:16.803Z [INFO] Workspace initialized: da3e72aa-c809-49db-8637-7e425b9c1122 (checkpoints: 0)
+2026-03-20T10:36:16.816Z [INFO] Starting Copilot CLI: 1.0.9
+2026-03-20T10:36:16.816Z [INFO] Node.js version: v24.11.1
+2026-03-20T10:36:16.817Z [INFO] Registering foreground session: da3e72aa-c809-49db-8637-7e425b9c1122
+2026-03-20T10:36:17.010Z [INFO] No update needed, current version is 1.0.9, fetched latest release is v1.0.9
+2026-03-20T10:36:17.114Z [INFO] Login status unknown
+2026-03-20T10:36:17.114Z [INFO] Registering foreground session: da3e72aa-c809-49db-8637-7e425b9c1122
+2026-03-20T10:36:17.130Z [INFO] Remote session access enabled
+2026-03-20T10:36:17.132Z [INFO] Init suggestion check completed
+2026-03-20T10:36:17.149Z [INFO] Welcome bradleyeast!
+2026-03-20T10:36:17.162Z [ERROR] Starting remote MCP client for github-mcp-server with url: https://api.individual.githubcopilot.com/mcp/readonly
+2026-03-20T10:36:17.162Z [ERROR] Creating MCP client for github-mcp-server...
+2026-03-20T10:36:17.163Z [ERROR] Connecting MCP client for github-mcp-server...
+2026-03-20T10:36:17.231Z [INFO] Registering foreground session: da3e72aa-c809-49db-8637-7e425b9c1122
+2026-03-20T10:36:17.495Z [INFO] [Octokit] GET /repos/bradleyeast/Ubiquitous-OS/pulls?head=bradleyeast%3Amaster&state=open&per_page=1 - 200 with id F950:B82C1:34A0DB:415541:69BD2321 in 224ms
+2026-03-20T10:36:17.848Z [ERROR] MCP client for github-mcp-server connected, took 684ms
+2026-03-20T10:36:17.848Z [ERROR] Started MCP client for remote server github-mcp-server
+2026-03-20T10:36:17.849Z [ERROR] GitHub MCP server configured after authentication
+2026-03-20T10:36:17.934Z [INFO] Memory enablement check: enabled
+2026-03-20T10:36:18.448Z [INFO] Memory enablement check: enabled
+2026-03-20T10:37:44.518Z [INFO] [Octokit] GET /repos/bradleyeast/Ubiquitous-OS/pulls?state=open&per_page=50&sort=updated&direction=desc - 200 with id F91E:39E1B:1C0E35E:1825B45:69BD2377 in 255ms
+2026-03-20T10:37:44.543Z [INFO] [Octokit] POST /graphql - 200 with id F926:28ADA:1DDDB66:19EE344:69BD2377 in 278ms
+2026-03-20T10:37:44.585Z [INFO] [Octokit] GET /repos/bradleyeast/Ubiquitous-OS/issues?state=open&per_page=50&sort=updated&direction=desc - 200 with id F91A:2307F:1C266C9:182FAEB:69BD2377 in 324ms
+2026-03-20T10:40:18.745Z [ERROR] Failed to write clipboard image to disk: Error: Failed to get image: No image data found
+2026-03-20T10:40:23.123Z [INFO] [Octokit] GET /repos/bradleyeast/Ubiquitous-OS/pulls?state=open&per_page=50&sort=updated&direction=desc - 200 with id F966:739E:34A5CE:41709A:69BD2416 in 244ms
+2026-03-20T10:40:23.137Z [INFO] [Octokit] POST /graphql - 200 with id F910:60401:3593BE:426657:69BD2416 in 257ms
+2026-03-20T10:40:23.185Z [INFO] [Octokit] GET /repos/bradleyeast/Ubiquitous-OS/issues?state=open&per_page=50&sort=updated&direction=desc - 200 with id F960:C41AF:3AF9D2:47C8DC:69BD2416 in 308ms
+2026-03-20T10:42:55.376Z [INFO] Memory enablement check: enabled
+2026-03-20T10:42:55.720Z [INFO]  
+2026-03-20T10:42:55.721Z [INFO] --- Start of group: configured settings: ---
+2026-03-20T10:42:55.721Z [INFO] --- End of group ---
+2026-03-20T10:42:56.045Z [INFO]  
+2026-03-20T10:42:56.045Z [INFO] --- Start of group: configured settings: ---
+2026-03-20T10:42:56.045Z [INFO] --- End of group ---
+2026-03-20T10:42:56.253Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-20T10:42:56.254Z [INFO] --- End of group ---
+2026-03-20T10:42:56.325Z [INFO] CompactionProcessor: Utilization 26.8% (17147/64000 tokens) below threshold 80%
+2026-03-20T10:42:56.405Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-20T10:42:56.427Z [INFO]  
+2026-03-20T10:42:56.428Z [INFO] --- Start of group: configured settings: ---
+2026-03-20T10:42:56.428Z [INFO] --- End of group ---
+2026-03-20T10:42:56.569Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-03-20T10:42:56.569Z [INFO] --- End of group ---
+2026-03-20T10:42:56.569Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-20T10:42:58.360Z [INFO] --- End of group ---
+2026-03-20T10:42:58.432Z [INFO] Session named: "Commit OS Loader Changes"
+2026-03-20T10:42:58.926Z [INFO] --- End of group ---
+2026-03-20T10:43:34.887Z [INFO] CompactionProcessor: Utilization 27.1% (17331/64000 tokens) below threshold 80%
+2026-03-20T10:43:34.999Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-20T10:43:36.677Z [INFO] --- End of group ---
+2026-03-20T10:43:46.473Z [INFO] CompactionProcessor: Utilization 27.3% (17487/64000 tokens) below threshold 80%
+2026-03-20T10:43:46.535Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-20T10:43:47.972Z [INFO] --- End of group ---
+2026-03-20T10:43:58.380Z [INFO] CompactionProcessor: Utilization 27.6% (17637/64000 tokens) below threshold 80%
+2026-03-20T10:43:58.460Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-20T10:43:59.885Z [INFO] --- End of group ---
+2026-03-20T10:43:59.948Z [INFO] CompactionProcessor: Utilization 27.7% (17712/64000 tokens) below threshold 80%
+2026-03-20T10:44:00.011Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-03-20T10:44:01.132Z [INFO] --- End of group ---

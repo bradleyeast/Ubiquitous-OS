@@ -1,0 +1,4 @@
+curl http://localhost:5195
+echo "page hit"
+./webattack
+
