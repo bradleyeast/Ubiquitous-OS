@@ -18,5 +18,5 @@ SECTIONS {
     . = . + 0x20000; /* 128 KB heap */
     __heap_end = .;
     . = ALIGN(8);
-    _stack_top = 0x80000;
+    _stack_top = 0xC0000; /* 64 KB above heap end at 0xB0000 */
 }

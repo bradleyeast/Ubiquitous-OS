@@ -7,6 +7,7 @@
 #include <stddef.h>
 
 #define GPIO_BASE 0x3F200000UL
+#define GPFSEL0   (*(volatile uint32_t *)(GPIO_BASE + 0x00))
 #define GPFSEL1   (*(volatile uint32_t *)(GPIO_BASE + 0x04))
 #define GPFSEL2   (*(volatile uint32_t *)(GPIO_BASE + 0x08))
 #define GPSET0    (*(volatile uint32_t *)(GPIO_BASE + 0x1C))
@@ -28,13 +29,19 @@ static const char keymap[ROWS][COLS] = {
 };
 
 static void gpio_set_input(int pin) {
-    volatile uint32_t *gpfsel = (pin < 20) ? ((pin < 10) ? &GPFSEL1 : &GPFSEL2) : &GPFSEL2;
+    volatile uint32_t *gpfsel;
+    if (pin < 10)      gpfsel = &GPFSEL0;
+    else if (pin < 20) gpfsel = &GPFSEL1;
+    else               gpfsel = &GPFSEL2;
     int shift = (pin % 10) * 3;
     *gpfsel &= ~(7 << shift); // Set as input (000)
 }
 
 static void gpio_set_output(int pin) {
-    volatile uint32_t *gpfsel = (pin < 20) ? ((pin < 10) ? &GPFSEL1 : &GPFSEL2) : &GPFSEL2;
+    volatile uint32_t *gpfsel;
+    if (pin < 10)      gpfsel = &GPFSEL0;
+    else if (pin < 20) gpfsel = &GPFSEL1;
+    else               gpfsel = &GPFSEL2;
     int shift = (pin % 10) * 3;
     *gpfsel = (*gpfsel & ~(7 << shift)) | (1 << shift); // Set as output (001)
 }
